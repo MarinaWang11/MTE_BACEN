@@ -9,7 +9,7 @@ inadimplência do crédito às famílias.
 ## Links
 
 - **Repositório:** https://github.com/MarinaWang11/MTE_BACEN.git
-- **Dashboard publicado:** [mercado_trabalho_inadimplencia_credito_pf.streamlit.app](https://mercado-trabalho-inadimplencia-credito-pf.streamlit.app/)
+- **Dashboard publicado:** [mercado-trabalho-inadimplencia-credito-pf.streamlit.app](https://mercado-trabalho-inadimplencia-credito-pf.streamlit.app/)
 
 ## Perguntas de pesquisa e principais achados
 
