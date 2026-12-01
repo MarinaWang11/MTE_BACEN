@@ -1,0 +1,11 @@
+[theme]
+# Tema claro fixo, com as mesmas cores dos gráficos (dashboard/graficos.py)
+base = "light"
+primaryColor = "#2370cd"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6f8"
+textColor = "#191919"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

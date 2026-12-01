@@ -1,0 +1,13 @@
+# Dados brutos (≈ 5,5 GB): baixar das fontes oficiais — ver README
+data/scrdata_2025/
+data/scrdata_2026/
+data/CAGED_2025/
+data/CAGED_2026/
+
+# data/processed/ e data/geo/ SÃO versionados: o dashboard depende deles
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
